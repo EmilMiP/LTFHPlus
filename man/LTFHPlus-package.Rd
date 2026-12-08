@@ -22,6 +22,7 @@ Useful links:
 
 Authors:
 \itemize{
+  \item Emil Michael Pedersen \email{emp@ph.au.dk}
   \item Florian Privé \email{florian.prive.21@gmail.com} [thesis advisor]
   \item Jette Steinbach \email{jst@econ.au.dk}
 }

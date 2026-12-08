@@ -1,6 +1,7 @@
 # From trio information to full families
 
 ``` r
+
 library(LTFHPlus)
 library(dplyr)
 library(igraph)
@@ -37,6 +38,7 @@ trio information is typically stored and helps readability in small
 example datasets.
 
 ``` r
+
 # Setting seed:
 set.seed(555)
 
@@ -77,6 +79,7 @@ be found in registers. It is possible to have multiple families in the
 same input data or single individuals with no family links.
 
 ``` r
+
 graph = prepare_graph(.tbl = family, 
                       node_attributes = thrs,
                       fcol = "dadcol",
@@ -85,9 +88,9 @@ graph = prepare_graph(.tbl = family,
 graph
 ```
 
-    ## IGRAPH 08de485 DN-- 31 44 -- 
+    ## IGRAPH a292999 DN-- 31 44 -- 
     ## + attr: name (v/c), sex (v/c)
-    ## + edges from 08de485 (vertex names):
+    ## + edges from a292999 (vertex names):
     ##  [1] dad     ->pid        mom     ->pid        dad     ->sib       
     ##  [4] mom     ->sib        dad2    ->mhs        mom     ->mhs       
     ##  [7] dad     ->phs        mom2    ->phs        mgf     ->mom       
@@ -109,6 +112,7 @@ We can construct a kinship matrix from all family members present in
 $`n`$. We can identify the family members of degree $`2`$ like this:
 
 ``` r
+
 # get_family_graphs wraps make_ego_graph returns a formatted tbl
 fam_graph = get_family_graphs(pop_graph = graph,
                               ndegree = 2,
@@ -140,6 +144,7 @@ standard plot function from the igraph package, however it is not ideal
 for pedigrees past a certain size.
 
 ``` r
+
 plot(fam_graph$fam_graph[[1]], # choosing pid's family graph 
      layout = layout_as_tree,
      vertex.size = 27.5,
@@ -162,6 +167,7 @@ Finally, the kinship matrix can be calculated with
 in the following way:
 
 ``` r
+
 get_kinship(fam_graph$fam_graph[[1]], h2 = 1, index_id = "pid", add_ind = FALSE)
 ```
 
@@ -189,6 +195,7 @@ One such example is using the plotting functionality of pedigrees in
 kinship2.
 
 ``` r
+
 trio = graph_to_trio(graph = fam_graph$fam_graph[[1]], fixParents = TRUE)
 trio
 ```
@@ -216,6 +223,7 @@ which can be used to utilise the powerful plotting tool kit available in
 the kinship2 package.
 
 ``` r
+
 pedigree = with(trio,kinship2::pedigree(id = id, dadid = dadid,momid =  momid,sex =  sex))
 
 plot(pedigree)

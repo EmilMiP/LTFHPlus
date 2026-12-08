@@ -180,16 +180,16 @@ tol = 0.01)
 #> # A tibble: 10 × 4
 #>    fam_ID    indiv_ID  genetic_est genetic_se
 #>    <chr>     <chr>           <dbl>      <dbl>
-#>  1 fam_ID_1  fam_ID_1     -0.0175     0.00433
-#>  2 fam_ID_2  fam_ID_2     -0.0339     0.00415
-#>  3 fam_ID_3  fam_ID_3     -0.0233     0.00402
-#>  4 fam_ID_4  fam_ID_4     -0.0136     0.00447
-#>  5 fam_ID_5  fam_ID_5     -0.0238     0.00404
-#>  6 fam_ID_6  fam_ID_6     -0.0346     0.00401
-#>  7 fam_ID_7  fam_ID_7     -0.0290     0.00439
-#>  8 fam_ID_8  fam_ID_8     -0.00278    0.00446
-#>  9 fam_ID_9  fam_ID_9      1.20       0.00172
-#> 10 fam_ID_10 fam_ID_10    -0.00219    0.00454
+#>  1 fam_ID_1  fam_ID_1     -0.00220    0.00403
+#>  2 fam_ID_2  fam_ID_2     -0.0323     0.00435
+#>  3 fam_ID_3  fam_ID_3      0.968      0.00175
+#>  4 fam_ID_4  fam_ID_4     -0.0112     0.00411
+#>  5 fam_ID_5  fam_ID_5     -0.0321     0.00413
+#>  6 fam_ID_6  fam_ID_6     -0.0276     0.00429
+#>  7 fam_ID_7  fam_ID_7     -0.0399     0.00435
+#>  8 fam_ID_8  fam_ID_8      1.32       0.00168
+#>  9 fam_ID_9  fam_ID_9     -0.0237     0.00431
+#> 10 fam_ID_10 fam_ID_10    -0.0116     0.00450
 # 
 sims <- simulate_under_LTM(fam_vec = c(), n_fam = NULL, add_ind = TRUE, 
 h2 = 0.5, n_sim=10, pop_prev = .05)
@@ -202,14 +202,14 @@ out = c("genetic"), tol = 0.01)
 #> # A tibble: 10 × 4
 #>    fam_ID    indiv_ID  genetic_est genetic_se
 #>    <chr>     <chr>           <dbl>      <dbl>
-#>  1 fam_ID_1  fam_ID_1    -0.00512     0.00382
-#>  2 fam_ID_2  fam_ID_2    -0.00605     0.00371
-#>  3 fam_ID_3  fam_ID_3     0.00493     0.00369
-#>  4 fam_ID_4  fam_ID_4    -0.00586     0.00399
-#>  5 fam_ID_5  fam_ID_5     0.000930    0.00386
-#>  6 fam_ID_6  fam_ID_6    -0.000974    0.00358
-#>  7 fam_ID_7  fam_ID_7    -0.00493     0.00367
-#>  8 fam_ID_8  fam_ID_8    -0.00966     0.00367
-#>  9 fam_ID_9  fam_ID_9    -0.00520     0.00380
-#> 10 fam_ID_10 fam_ID_10   -0.00387     0.00385
+#>  1 fam_ID_1  fam_ID_1     0.00251     0.00374
+#>  2 fam_ID_2  fam_ID_2     0.000619    0.00383
+#>  3 fam_ID_3  fam_ID_3    -0.00255     0.00378
+#>  4 fam_ID_4  fam_ID_4    -0.000767    0.00375
+#>  5 fam_ID_5  fam_ID_5     0.00378     0.00374
+#>  6 fam_ID_6  fam_ID_6    -0.00589     0.00408
+#>  7 fam_ID_7  fam_ID_7    -0.00115     0.00392
+#>  8 fam_ID_8  fam_ID_8    -0.00738     0.00405
+#>  9 fam_ID_9  fam_ID_9    -0.0105      0.00366
+#> 10 fam_ID_10 fam_ID_10   -0.00541     0.00365
 ```

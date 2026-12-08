@@ -1,11 +1,21 @@
 # Changelog
 
+## Changes in v2.2.1
+
+- Removed deprecated use of purrr::invoke()
+
 ## Changes in v2.2.0
 
-- Added get_generations(), label_relatives(), get_relations(),
-  get_family_graphs(), and Relation_per_proband_plot() functions to
-  label relatives, summarise per-family relatives, and summary pedigree
-  information visualisation
+CRAN release: 2025-11-17
+
+- Added several functions to assist labelling relatives, summarising
+  per-family relatives, and summary pedigree information visualisation
+  - get_generations()
+  - label_relatives()
+  - get_relations()
+  - get_family_graphs()
+  - Relation_per_proband_plot()
+- Added vignette on pedigree visualisation and labelling relatives
 
 ## Changes in v2.1.4
 

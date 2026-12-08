@@ -226,13 +226,6 @@ diag(full_corrmat) <- 1
 sims <- simulate_under_LTM(fam_vec = c("m","f"), n_fam = NULL, add_ind = TRUE, 
 genetic_corrmat = genetic_corrmat, full_corrmat = full_corrmat, h2 = rep(.5,3), 
 n_sim = 1, pop_prev = rep(.1,3))
-#> Warning: There was 1 warning in `mutate()`.
-#> ℹ In argument: `max_age = purrr::invoke(pmax, select(., ends_with("_age")))`.
-#> Caused by warning:
-#> ! `invoke()` was deprecated in purrr 1.0.0.
-#> ℹ Please use `exec()` instead.
-#> ℹ The deprecated feature was likely used in the LTFHPlus package.
-#>   Please report the issue at <https://github.com/EmilMiP/LTFHPlus/issues>.
 estimate_liability(.tbl = sims$thresholds, h2 = rep(.5,3), 
 genetic_corrmat = genetic_corrmat, full_corrmat = full_corrmat,
 pid = "indiv_ID", fam_id = "fam_ID", role = "role", out = c(1), 
@@ -241,7 +234,7 @@ phen_names = paste0("phenotype", 1:3), tol = 0.01)
 #> # A tibble: 1 × 8
 #>   fam_ID   indiv_ID genetic_phenotype1_est genetic_phenotype1_se
 #>   <chr>    <chr>                     <dbl>                 <dbl>
-#> 1 fam_ID_1 fam_ID_1                -0.0318               0.00773
+#> 1 fam_ID_1 fam_ID_1                  0.248               0.00588
 #> # ℹ 4 more variables: genetic_phenotype2_est <dbl>,
 #> #   genetic_phenotype2_se <dbl>, genetic_phenotype3_est <dbl>,
 #> #   genetic_phenotype3_se <dbl>

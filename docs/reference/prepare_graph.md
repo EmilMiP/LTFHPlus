@@ -67,8 +67,8 @@ thresholds <- data.frame(
   upper = c(0.8, 0.8, 0.8, 0.7))
 
 prepare_graph(fam, icol = "id", fcol = "dadcol", mcol = "momcol", node_attributes = thresholds)
-#> IGRAPH fcb229f DN-- 4 3 -- 
+#> IGRAPH 8b5bdbd DN-- 4 3 -- 
 #> + attr: name (v/c), lower (v/n), upper (v/n)
-#> + edges from fcb229f (vertex names):
+#> + edges from 8b5bdbd (vertex names):
 #> [1] dad->pid mom->pid pgf->dad
 ```

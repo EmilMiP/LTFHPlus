@@ -19,14 +19,14 @@
 Source:
 [`DESCRIPTION`](https://github.com/EmilMiP/LTFHPlus/blob/HEAD/DESCRIPTION)
 
-Pedersen E, Privé F, Steinbach J (2025). *LTFHPlus: Implementation of
-LT-FH++*. R package version 2.2.0,
+Pedersen E, Privé F, Steinbach J (2026). *LTFHPlus: Implementation of
+LT-FH++*. R package version 2.2.1,
 <https://emilmip.github.io/LTFHPlus/>.
 
     @Manual{,
       title = {LTFHPlus: Implementation of LT-FH++},
       author = {Emil Michael Pedersen and Florian Privé and Jette Steinbach},
-      year = {2025},
-      note = {R package version 2.2.0},
+      year = {2026},
+      note = {R package version 2.2.1},
       url = {https://emilmip.github.io/LTFHPlus/},
     }

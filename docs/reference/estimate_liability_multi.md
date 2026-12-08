@@ -214,7 +214,7 @@ phen_names = paste0("phenotype", 1:3), tol = 0.01)
 #> # A tibble: 1 × 8
 #>   fam_ID   indiv_ID genetic_phenotype1_est genetic_phenotype1_se
 #>   <chr>    <chr>                     <dbl>                 <dbl>
-#> 1 fam_ID_1 fam_ID_1                  0.138               0.00711
+#> 1 fam_ID_1 fam_ID_1                 -0.101               0.00744
 #> # ℹ 4 more variables: genetic_phenotype2_est <dbl>,
 #> #   genetic_phenotype2_se <dbl>, genetic_phenotype3_est <dbl>,
 #> #   genetic_phenotype3_se <dbl>

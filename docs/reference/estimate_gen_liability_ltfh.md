@@ -84,9 +84,9 @@ parent_threshold <- 0.8
 
 estimate_gen_liability_ltfh(h2, phen, child_threshold, parent_threshold)
 #>   CHILD_STATUS P1_STATUS P2_STATUS SIB_STATUS NUM_SIBS post_gen_liab
-#> 1            0         1         0          1        2     0.1591523
-#> 2            0         1         1          0        0     0.3500480
+#> 1            0         1         0          1        2     0.1556253
+#> 2            0         1         1          0        0     0.3476219
 #>   post_gen_liab_se
-#> 1      0.003150908
-#> 2      0.003289368
+#> 1      0.003051023
+#> 2      0.003225214
 ```

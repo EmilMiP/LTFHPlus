@@ -1,4 +1,8 @@
 
+# Changes in v2.2.1
+
+* Removed deprecated use of purrr::invoke()
+
 # Changes in v2.2.0
 
 * Added several functions to assist labelling relatives, summarising per-family relatives, and summary pedigree information visualisation

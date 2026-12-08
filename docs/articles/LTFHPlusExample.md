@@ -3,6 +3,7 @@
 First, we will load the packages that we will need for the example:
 
 ``` r
+
 library(LTFHPlus)
 library(dplyr)
 library(MASS)
@@ -54,23 +55,13 @@ formatted input that is ready to be input to estimate the genetic
 liability.
 
 ``` r
+
 sims <- simulate_under_LTM(fam_vec = c("m","f","s1"), 
                            n_fam = NULL, 
                            add_ind = TRUE, 
                            h2 = h2, 
                            n_sim = 10, 
                            pop_prev = .1)
-```
-
-    ## Warning: There was 1 warning in `mutate()`.
-    ## ℹ In argument: `max_age = purrr::invoke(pmax, select(., ends_with("_age")))`.
-    ## Caused by warning:
-    ## ! `invoke()` was deprecated in purrr 1.0.0.
-    ## ℹ Please use `exec()` instead.
-    ## ℹ The deprecated feature was likely used in the LTFHPlus package.
-    ##   Please report the issue at <https://github.com/EmilMiP/LTFHPlus/issues>.
-
-``` r
 sims
 ```
 
@@ -153,6 +144,7 @@ framework also allows for easy use on high performance computing (HPC)
 clusters. In this example, we will utilize 4 threads.
 
 ``` r
+
 #Setting up parallelization backend
 plan(tweak(multisession, workers = nthreads))
 #performs LT-FH++ analysis
@@ -166,6 +158,7 @@ simu_liab = estimate_liability(.tbl = sims$thresholds,
     ## The number of workers is 4
 
 ``` r
+
 simu_liab
 ```
 

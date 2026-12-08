@@ -1,6 +1,7 @@
 # LT-FH++ Graph Example
 
 ``` r
+
 library(LTFHPlus)
 library(dplyr)
 library(igraph)
@@ -49,6 +50,7 @@ function. It is possible to construct the graph without this information
 and only construct the desired families.
 
 ``` r
+
 # example of register trio input
 family = tribble(
   ~id, ~momcol, ~dadcol,
@@ -94,6 +96,7 @@ family = tribble(
     ## 17 hsmucousin hsmuncleW hsmuncle
 
 ``` r
+
 # random thresholds to store as attributes
 thrs =  tibble(
  id = family %>% select(1:3) %>% unlist() %>% unique(),
@@ -122,6 +125,7 @@ With the above input, we can construct the graph for the population
 specified in `family` and attach the information in `thrs`:
 
 ``` r
+
 graph = prepare_graph(.tbl = family, 
                       node_attributes = thrs,
                       fcol = "dadcol",
@@ -130,9 +134,9 @@ graph = prepare_graph(.tbl = family,
 graph
 ```
 
-    ## IGRAPH 750e52d DN-- 31 44 -- 
+    ## IGRAPH 1c10ab3 DN-- 31 44 -- 
     ## + attr: name (v/c), lower (v/n), upper (v/n)
-    ## + edges from 750e52d (vertex names):
+    ## + edges from 1c10ab3 (vertex names):
     ##  [1] dad     ->pid        mom     ->pid        dad     ->sib       
     ##  [4] mom     ->sib        dad2    ->mhs        mom     ->mhs       
     ##  [7] dad     ->phs        mom2    ->phs        mgf     ->mom       
@@ -165,6 +169,7 @@ local graphs around each of the genotyped individuals. Here, we simply
 use every individual for the illustration:
 
 ``` r
+
 genotyped_ids = V(graph)$name
 
 family_graphs = tibble(
@@ -183,6 +188,7 @@ We can construct a kinship matrix for a local graph in the following
 way:
 
 ``` r
+
 get_kinship(family_graphs$fam_graph[[1]], h2 = 1, index_id = family_graphs$pid[1])
 ```
 
@@ -221,6 +227,7 @@ illustrative purposes. We will use
 in the folling way:
 
 ``` r
+
 ltfhpp = estimate_liability(
   family_graphs = family_graphs,
   h2 = .5,
