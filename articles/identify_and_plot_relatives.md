@@ -1,6 +1,7 @@
 # Identifying, labelling, and plotting family relations from graphs
 
 ``` r
+
 library(LTFHPlus)
 library(dplyr)
 library(igraph)
@@ -16,6 +17,7 @@ documentation in one of those packages for details on the minnbreast
 data.
 
 ``` r
+
 # load minnbreast data
 data("minnbreast", package = "kinship2")
 #printing a viewable version of the tibble:
@@ -33,6 +35,7 @@ refer to this graph as a population graph, as it contains all
 individuals in the population considered.
 
 ``` r
+
 # create a (population) graph, with all individuals and all familial links
 pop_graph = prepare_graph(.tbl = select(minnbreast, id, motherid, fatherid),
                           icol = "id",
@@ -46,12 +49,13 @@ number of individuals in the data and the number of identified familial
 links.
 
 ``` r
+
 delete_edges(pop_graph, E(pop_graph)[which_mutual(pop_graph)])
 ```
 
-    ## IGRAPH 60912df DN-- 28081 30720 -- 
+    ## IGRAPH 96efe1c DN-- 28081 30720 -- 
     ## + attr: name (v/c)
-    ## + edges from 60912df (vertex names):
+    ## + edges from 96efe1c (vertex names):
     ##  [1] 25->3  4 ->3  1 ->4  2 ->4  1 ->5  2 ->5  1 ->6  2 ->6  1 ->7  2 ->7 
     ## [11] 1 ->8  2 ->8  1 ->9  2 ->9  1 ->10 2 ->10 5 ->11 26->11 5 ->12 26->12
     ## [21] 5 ->13 26->13 6 ->14 27->14 6 ->15 27->15 6 ->16 27->16 28->17 8 ->17
@@ -80,6 +84,7 @@ probands in the `minnbreast` data, including up to 10th degree relatives
 to ensure we capture all possible family members in the data.
 
 ``` r
+
 # get family graphs for all probands in minnbreast data
 family_graphs = get_family_graphs(pop_graph = pop_graph,
                                   ndegree = 10, # picking 10th degree relatives, to ensure we get all possible family members in the data
@@ -116,6 +121,7 @@ as kinship and generational steps. The generational steps are used for
 plotting later.
 
 ``` r
+
 # extracting just the set of individuals labelled as "proband" in the minnbreast data
 proband_ids = minnbreast %>% filter(proband == 1) %>%
   pull(id)
@@ -164,6 +170,7 @@ labels and what they mean can be seen here:
   cousin, etc.
 
 ``` r
+
 p2 = Relation_per_proband_plot(labelled_relations = labelled_data, proband_vec = proband_ids)
 p2 # can be modified with ggplot2 functions
 ```

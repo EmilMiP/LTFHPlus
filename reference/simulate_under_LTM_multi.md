@@ -150,16 +150,16 @@ simulate_under_LTM_multi()
 #> # A tibble: 1,000 × 26
 #>    fam_ID    g_phenotype1 o_phenotype1 m_phenotype1 f_phenotype1 s1_phenotype1
 #>    <chr>            <dbl>        <dbl>        <dbl>        <dbl>         <dbl>
-#>  1 fam_ID_1        -0.428     -1.34         -0.0952      -0.791          1.40 
-#>  2 fam_ID_2        -0.301     -0.645         1.71        -1.28           0.258
-#>  3 fam_ID_3        -1.11      -2.16         -0.869       -2.03          -1.93 
-#>  4 fam_ID_4         0.424      1.10          0.922        0.871         -0.895
-#>  5 fam_ID_5         0.114     -1.16          1.10        -1.62          -0.263
-#>  6 fam_ID_6         0.993      1.45          1.31         0.0951        -0.787
-#>  7 fam_ID_7         0.434      1.04         -0.585        2.83           1.05 
-#>  8 fam_ID_8        -0.174     -0.00258      -1.58        -1.02          -0.461
-#>  9 fam_ID_9         0.424      0.970         1.06        -0.963          1.69 
-#> 10 fam_ID_10       -0.154      1.31         -0.958       -0.102          1.08 
+#>  1 fam_ID_1        0.959        1.34         1.38          0.820         2.04 
+#>  2 fam_ID_2        1.46         2.33        -0.548         1.43          2.03 
+#>  3 fam_ID_3       -0.573        0.0225      -0.481         1.46         -0.288
+#>  4 fam_ID_4       -0.104       -0.343        0.848        -0.355         0.226
+#>  5 fam_ID_5        0.603       -0.165        0.287        -0.640        -1.40 
+#>  6 fam_ID_6        0.538        0.910        0.830        -1.45          0.693
+#>  7 fam_ID_7       -0.0690      -0.425       -0.0800        0.844         0.250
+#>  8 fam_ID_8       -0.175        0.131       -0.885        -0.675        -0.207
+#>  9 fam_ID_9       -0.718       -0.706       -0.377         0.495        -0.166
+#> 10 fam_ID_10       0.379        0.373        0.978        -0.412         0.384
 #> # ℹ 990 more rows
 #> # ℹ 20 more variables: mgm_phenotype1 <dbl>, mgf_phenotype1 <dbl>,
 #> #   pgm_phenotype1 <dbl>, pgf_phenotype1 <dbl>, o_phenotype1_status <lgl>,
@@ -174,16 +174,16 @@ simulate_under_LTM_multi()
 #> # A tibble: 1,000 × 26
 #>    fam_ID    g_phenotype2 o_phenotype2 m_phenotype2 f_phenotype2 s1_phenotype2
 #>    <chr>            <dbl>        <dbl>        <dbl>        <dbl>         <dbl>
-#>  1 fam_ID_1        0.313       0.00468        0.990       -1.18         0.570 
-#>  2 fam_ID_2       -0.510      -0.928          0.570       -0.349       -0.0342
-#>  3 fam_ID_3        0.0908     -0.0394         1.63         0.305        2.16  
-#>  4 fam_ID_4       -0.941      -1.83           0.512        0.956       -0.377 
-#>  5 fam_ID_5       -0.980      -0.356         -1.78        -0.548       -1.06  
-#>  6 fam_ID_6       -0.723      -0.798         -1.35        -0.793       -0.999 
-#>  7 fam_ID_7       -0.475      -1.20           0.422       -1.64         0.597 
-#>  8 fam_ID_8        0.655      -0.592          1.30        -1.26        -0.836 
-#>  9 fam_ID_9       -1.02       -0.0343         0.926       -0.677       -0.893 
-#> 10 fam_ID_10       0.0292      0.616         -1.31         1.02         0.434 
+#>  1 fam_ID_1        -1.43      -0.746        -1.10        -0.444         -1.49 
+#>  2 fam_ID_2        -0.428     -1.34         -0.0952      -0.791          1.40 
+#>  3 fam_ID_3        -0.301     -0.645         1.71        -1.28           0.258
+#>  4 fam_ID_4        -1.11      -2.16         -0.869       -2.03          -1.93 
+#>  5 fam_ID_5         0.424      1.10          0.922        0.871         -0.895
+#>  6 fam_ID_6         0.114     -1.16          1.10        -1.62          -0.263
+#>  7 fam_ID_7         0.993      1.45          1.31         0.0951        -0.787
+#>  8 fam_ID_8         0.434      1.04         -0.585        2.83           1.05 
+#>  9 fam_ID_9        -0.174     -0.00258      -1.58        -1.02          -0.461
+#> 10 fam_ID_10        0.424      0.970         1.06        -0.963          1.69 
 #> # ℹ 990 more rows
 #> # ℹ 20 more variables: mgm_phenotype2 <dbl>, mgf_phenotype2 <dbl>,
 #> #   pgm_phenotype2 <dbl>, pgf_phenotype2 <dbl>, o_phenotype2_status <lgl>,
@@ -198,16 +198,16 @@ simulate_under_LTM_multi()
 #> # A tibble: 1,000 × 26
 #>    fam_ID    g_phenotype3 o_phenotype3 m_phenotype3 f_phenotype3 s1_phenotype3
 #>    <chr>            <dbl>        <dbl>        <dbl>        <dbl>         <dbl>
-#>  1 fam_ID_1       -0.573       0.0225       -0.481         1.46         -0.288
-#>  2 fam_ID_2       -0.104      -0.343         0.848        -0.355         0.226
-#>  3 fam_ID_3        0.603      -0.165         0.287        -0.640        -1.40 
-#>  4 fam_ID_4        0.538       0.910         0.830        -1.45          0.693
-#>  5 fam_ID_5       -0.0690     -0.425        -0.0800        0.844         0.250
-#>  6 fam_ID_6       -0.175       0.131        -0.885        -0.675        -0.207
-#>  7 fam_ID_7       -0.718      -0.706        -0.377         0.495        -0.166
-#>  8 fam_ID_8        0.379       0.373         0.978        -0.412         0.384
-#>  9 fam_ID_9        0.233      -0.260        -0.672         0.148        -0.445
-#> 10 fam_ID_10      -0.153       0.00952      -0.532        -1.25         -0.611
+#>  1 fam_ID_1       -0.0725     -1.13          -0.784       -0.972        0.0342
+#>  2 fam_ID_2        0.313       0.00468        0.990       -1.18         0.570 
+#>  3 fam_ID_3       -0.510      -0.928          0.570       -0.349       -0.0342
+#>  4 fam_ID_4        0.0908     -0.0394         1.63         0.305        2.16  
+#>  5 fam_ID_5       -0.941      -1.83           0.512        0.956       -0.377 
+#>  6 fam_ID_6       -0.980      -0.356         -1.78        -0.548       -1.06  
+#>  7 fam_ID_7       -0.723      -0.798         -1.35        -0.793       -0.999 
+#>  8 fam_ID_8       -0.475      -1.20           0.422       -1.64         0.597 
+#>  9 fam_ID_9        0.655      -0.592          1.30        -1.26        -0.836 
+#> 10 fam_ID_10      -1.02       -0.0343         0.926       -0.677       -0.893 
 #> # ℹ 990 more rows
 #> # ℹ 20 more variables: mgm_phenotype3 <dbl>, mgf_phenotype3 <dbl>,
 #> #   pgm_phenotype3 <dbl>, pgf_phenotype3 <dbl>, o_phenotype3_status <lgl>,
@@ -221,16 +221,16 @@ simulate_under_LTM_multi()
 #> # A tibble: 8,000 × 9
 #>    fam_ID    indiv_ID   role  lower_phenotype1 upper_phenotype1 lower_phenotype2
 #>    <chr>     <chr>      <chr>            <dbl>            <dbl>            <dbl>
-#>  1 fam_ID_1  fam_ID_1_1 o              -Inf                2.72             -Inf
-#>  2 fam_ID_2  fam_ID_2_1 o              -Inf                2.95             -Inf
-#>  3 fam_ID_3  fam_ID_3_1 o              -Inf                2.76             -Inf
-#>  4 fam_ID_4  fam_ID_4_1 o              -Inf                2.91             -Inf
-#>  5 fam_ID_5  fam_ID_5_1 o              -Inf                3.14             -Inf
-#>  6 fam_ID_6  fam_ID_6_1 o                 1.45             1.45             -Inf
-#>  7 fam_ID_7  fam_ID_7_1 o              -Inf                3.10             -Inf
-#>  8 fam_ID_8  fam_ID_8_1 o              -Inf                2.83             -Inf
-#>  9 fam_ID_9  fam_ID_9_1 o              -Inf                3.55             -Inf
-#> 10 fam_ID_10 fam_ID_10… o                 1.32             1.32             -Inf
+#>  1 fam_ID_1  fam_ID_1_1 o                 1.34             1.34          -Inf   
+#>  2 fam_ID_2  fam_ID_2_1 o                 2.34             2.34          -Inf   
+#>  3 fam_ID_3  fam_ID_3_1 o              -Inf                2.72          -Inf   
+#>  4 fam_ID_4  fam_ID_4_1 o              -Inf                3.21          -Inf   
+#>  5 fam_ID_5  fam_ID_5_1 o              -Inf                2.99          -Inf   
+#>  6 fam_ID_6  fam_ID_6_1 o              -Inf                2.59          -Inf   
+#>  7 fam_ID_7  fam_ID_7_1 o              -Inf                3.21             1.45
+#>  8 fam_ID_8  fam_ID_8_1 o              -Inf                2.95          -Inf   
+#>  9 fam_ID_9  fam_ID_9_1 o              -Inf                2.43          -Inf   
+#> 10 fam_ID_10 fam_ID_10… o              -Inf                2.79          -Inf   
 #> # ℹ 7,990 more rows
 #> # ℹ 3 more variables: upper_phenotype2 <dbl>, lower_phenotype3 <dbl>,
 #> #   upper_phenotype3 <dbl>
@@ -248,16 +248,16 @@ c("m","mgm","mgf","s","mhs")))
 #> # A tibble: 1,000 × 26
 #>    fam_ID   g_phenotype1 o_phenotype1 m_phenotype1 mgm_phenotype1 mgf_phenotype1
 #>    <chr>           <dbl>        <dbl>        <dbl>          <dbl>          <dbl>
-#>  1 fam_ID_1      0.389        -0.254       -0.667         -1.02           0.301 
-#>  2 fam_ID_2     -0.404        -1.10        -0.583         -0.591         -1.01  
-#>  3 fam_ID_3      0.0540       -0.0958       0.280         -0.908          1.97  
-#>  4 fam_ID_4     -0.186         0.210        0.304          0.655          0.757 
-#>  5 fam_ID_5      0.401         0.815       -1.05          -0.924         -0.0408
-#>  6 fam_ID_6      1.12          0.325       -0.761         -0.714         -0.487 
-#>  7 fam_ID_7     -1.37         -1.37        -0.0452        -1.37           0.482 
-#>  8 fam_ID_8      2.01          2.16         1.68           0.971          1.04  
-#>  9 fam_ID_9      0.00225      -0.612       -0.857         -0.712         -0.340 
-#> 10 fam_ID_…     -0.450        -1.83         0.0627        -0.0935        -0.276 
+#>  1 fam_ID_1       0.364         1.27         0.731         0.919          -0.485
+#>  2 fam_ID_2      -1.04         -1.87        -1.70         -0.353          -0.990
+#>  3 fam_ID_3      -0.634        -1.41        -0.667        -0.892          -1.71 
+#>  4 fam_ID_4      -0.216         0.203       -0.102        -0.195           0.679
+#>  5 fam_ID_5       0.0215       -0.109       -0.187        -0.465           0.611
+#>  6 fam_ID_6       0.477        -0.552       -0.365         1.49            0.318
+#>  7 fam_ID_7       0.402        -0.265       -0.267        -0.703           0.211
+#>  8 fam_ID_8      -0.489        -0.622       -0.882        -0.0498         -0.670
+#>  9 fam_ID_9       1.00          1.17         0.394        -0.555           1.25 
+#> 10 fam_ID_…      -0.210         0.405        0.512        -1.04           -0.327
 #> # ℹ 990 more rows
 #> # ℹ 20 more variables: s1_phenotype1 <dbl>, s2_phenotype1 <dbl>,
 #> #   mhs1_phenotype1 <dbl>, mhs2_phenotype1 <dbl>, o_phenotype1_status <lgl>,
@@ -272,16 +272,16 @@ c("m","mgm","mgf","s","mhs")))
 #> # A tibble: 1,000 × 26
 #>    fam_ID   g_phenotype2 o_phenotype2 m_phenotype2 mgm_phenotype2 mgf_phenotype2
 #>    <chr>           <dbl>        <dbl>        <dbl>          <dbl>          <dbl>
-#>  1 fam_ID_1      1.12           1.32       -0.555           0.599         0.403 
-#>  2 fam_ID_2     -0.121         -0.326      -0.0192         -0.172        -0.828 
-#>  3 fam_ID_3     -0.0501        -0.440       0.367           0.543         1.46  
-#>  4 fam_ID_4      0.353          0.353      -0.226          -0.376        -0.0302
-#>  5 fam_ID_5      0.663          0.826       0.987          -1.09          1.11  
-#>  6 fam_ID_6      0.00256        0.520       0.739          -0.805         0.732 
-#>  7 fam_ID_7      1.04           1.35        0.897           0.317         0.149 
-#>  8 fam_ID_8     -0.754         -0.310      -0.181          -1.56         -0.684 
-#>  9 fam_ID_9     -0.271         -0.773       0.844          -0.286         3.73  
-#> 10 fam_ID_…      0.827          1.84       -0.243          -0.588        -0.883 
+#>  1 fam_ID_1      -0.0964      -0.290        -0.220         -0.820        -0.259 
+#>  2 fam_ID_2      -0.0480      -0.0149        0.625          0.260         1.07  
+#>  3 fam_ID_3      -0.406        0.941         0.587         -0.670        -0.0582
+#>  4 fam_ID_4      -0.363       -0.338         1.69           1.01          0.137 
+#>  5 fam_ID_5       0.908        1.35          0.792          0.461        -0.771 
+#>  6 fam_ID_6       0.315       -0.0514       -0.552         -0.328         0.288 
+#>  7 fam_ID_7      -0.950       -0.129         0.515          1.33          1.85  
+#>  8 fam_ID_8      -0.0159      -0.567         1.02          -0.513        -1.85  
+#>  9 fam_ID_9      -0.581        0.112         0.142         -0.528         1.68  
+#> 10 fam_ID_…       0.770        0.633         1.53           1.66          0.574 
 #> # ℹ 990 more rows
 #> # ℹ 20 more variables: s1_phenotype2 <dbl>, s2_phenotype2 <dbl>,
 #> #   mhs1_phenotype2 <dbl>, mhs2_phenotype2 <dbl>, o_phenotype2_status <lgl>,
@@ -296,16 +296,16 @@ c("m","mgm","mgf","s","mhs")))
 #> # A tibble: 1,000 × 26
 #>    fam_ID   g_phenotype3 o_phenotype3 m_phenotype3 mgm_phenotype3 mgf_phenotype3
 #>    <chr>           <dbl>        <dbl>        <dbl>          <dbl>          <dbl>
-#>  1 fam_ID_1     -1.47         -1.77        -1.88           -1.07         -1.56  
-#>  2 fam_ID_2      0.529         0.727       -0.154          -0.311        -0.101 
-#>  3 fam_ID_3      1.13          1.66         1.88            0.409         0.740 
-#>  4 fam_ID_4      0.446         0.784        0.111          -0.224        -1.96  
-#>  5 fam_ID_5      0.00553      -0.361        1.15            1.03         -2.09  
-#>  6 fam_ID_6     -0.222         0.756       -2.41           -0.525         0.146 
-#>  7 fam_ID_7      0.403        -0.0793       0.0359         -1.42         -0.833 
-#>  8 fam_ID_8      0.0465        0.284       -0.289          -0.299         0.209 
-#>  9 fam_ID_9     -0.330         0.0340      -0.0332          1.05         -0.375 
-#> 10 fam_ID_…      0.216         0.286       -0.124          -0.442        -0.0778
+#>  1 fam_ID_1      -0.0144      -0.0573       0.130          0.0207        -0.862 
+#>  2 fam_ID_2       0.105       -0.232        1.72           0.366          1.80  
+#>  3 fam_ID_3       0.126        0.322       -0.349          0.860         -0.0310
+#>  4 fam_ID_4       0.667       -0.0342       1.57          -1.03           0.448 
+#>  5 fam_ID_5       1.08         1.33         0.936         -0.214          0.634 
+#>  6 fam_ID_6       0.492        0.934        1.08           0.204          0.823 
+#>  7 fam_ID_7       0.560        1.76        -0.474         -0.230         -0.250 
+#>  8 fam_ID_8       0.501        0.737        0.0492         0.539          0.808 
+#>  9 fam_ID_9       1.43         1.98         2.74           2.63          -0.841 
+#> 10 fam_ID_…       0.228        0.624        0.524          0.944         -0.0716
 #> # ℹ 990 more rows
 #> # ℹ 20 more variables: s1_phenotype3 <dbl>, s2_phenotype3 <dbl>,
 #> #   mhs1_phenotype3 <dbl>, mhs2_phenotype3 <dbl>, o_phenotype3_status <lgl>,
@@ -319,16 +319,16 @@ c("m","mgm","mgf","s","mhs")))
 #> # A tibble: 8,000 × 9
 #>    fam_ID    indiv_ID   role  lower_phenotype1 upper_phenotype1 lower_phenotype2
 #>    <chr>     <chr>      <chr>            <dbl>            <dbl>            <dbl>
-#>  1 fam_ID_1  fam_ID_1_1 o              -Inf                2.59             1.32
-#>  2 fam_ID_2  fam_ID_2_1 o              -Inf                2.99          -Inf   
-#>  3 fam_ID_3  fam_ID_3_1 o              -Inf                3.10          -Inf   
-#>  4 fam_ID_4  fam_ID_4_1 o              -Inf                3.03          -Inf   
-#>  5 fam_ID_5  fam_ID_5_1 o              -Inf                2.95          -Inf   
-#>  6 fam_ID_6  fam_ID_6_1 o              -Inf                2.55          -Inf   
-#>  7 fam_ID_7  fam_ID_7_1 o              -Inf                2.99             1.35
-#>  8 fam_ID_8  fam_ID_8_1 o                 2.18             2.18          -Inf   
-#>  9 fam_ID_9  fam_ID_9_1 o              -Inf                3.24          -Inf   
-#> 10 fam_ID_10 fam_ID_10… o              -Inf                2.68             1.85
+#>  1 fam_ID_1  fam_ID_1_1 o                 -Inf             2.87          -Inf   
+#>  2 fam_ID_2  fam_ID_2_1 o                 -Inf             2.87          -Inf   
+#>  3 fam_ID_3  fam_ID_3_1 o                 -Inf             3.31          -Inf   
+#>  4 fam_ID_4  fam_ID_4_1 o                 -Inf             2.43          -Inf   
+#>  5 fam_ID_5  fam_ID_5_1 o                 -Inf             2.59             1.35
+#>  6 fam_ID_6  fam_ID_6_1 o                 -Inf             3.03          -Inf   
+#>  7 fam_ID_7  fam_ID_7_1 o                 -Inf             3.21          -Inf   
+#>  8 fam_ID_8  fam_ID_8_1 o                 -Inf             2.79          -Inf   
+#>  9 fam_ID_9  fam_ID_9_1 o                 -Inf             3.48          -Inf   
+#> 10 fam_ID_10 fam_ID_10… o                 -Inf             2.51          -Inf   
 #> # ℹ 7,990 more rows
 #> # ℹ 3 more variables: upper_phenotype2 <dbl>, lower_phenotype3 <dbl>,
 #> #   upper_phenotype3 <dbl>
@@ -341,16 +341,16 @@ genetic_corrmat = genetic_corrmat, full_corrmat = full_corrmat, n_sim = 100)
 #> # A tibble: 100 × 10
 #>    fam_ID    m_phenotype1 f_phenotype1 s1_phenotype1 m_phenotype1_status
 #>    <chr>            <dbl>        <dbl>         <dbl> <lgl>              
-#>  1 fam_ID_1        1.04        -1.28         -0.761  FALSE              
-#>  2 fam_ID_2       -0.233        0.581         0.365  FALSE              
-#>  3 fam_ID_3       -2.32         0.0143       -0.768  FALSE              
-#>  4 fam_ID_4       -0.659       -0.0169       -0.0988 FALSE              
-#>  5 fam_ID_5       -0.765       -0.0794       -1.73   FALSE              
-#>  6 fam_ID_6        1.38         0.0513       -0.288  TRUE               
-#>  7 fam_ID_7        2.29        -0.950         0.468  TRUE               
-#>  8 fam_ID_8       -0.0787       0.114         1.19   FALSE              
-#>  9 fam_ID_9       -0.597        1.08          0.319  FALSE              
-#> 10 fam_ID_10       0.812       -0.372         0.463  FALSE              
+#>  1 fam_ID_1        1.29        -0.656        -0.519  TRUE               
+#>  2 fam_ID_2       -1.31         0.225        -0.430  FALSE              
+#>  3 fam_ID_3        0.187        0.435         0.220  FALSE              
+#>  4 fam_ID_4        0.0120       0.637        -0.231  FALSE              
+#>  5 fam_ID_5        0.199        1.46         -0.779  FALSE              
+#>  6 fam_ID_6        1.04        -1.28         -0.761  FALSE              
+#>  7 fam_ID_7       -0.233        0.581         0.365  FALSE              
+#>  8 fam_ID_8       -2.32         0.0143       -0.768  FALSE              
+#>  9 fam_ID_9       -0.659       -0.0169       -0.0988 FALSE              
+#> 10 fam_ID_10      -0.765       -0.0794       -1.73   FALSE              
 #> # ℹ 90 more rows
 #> # ℹ 5 more variables: f_phenotype1_status <lgl>, s1_phenotype1_status <lgl>,
 #> #   m_phenotype1_aoo <dbl>, f_phenotype1_aoo <dbl>, s1_phenotype1_aoo <dbl>
@@ -361,16 +361,16 @@ genetic_corrmat = genetic_corrmat, full_corrmat = full_corrmat, n_sim = 100)
 #> # A tibble: 100 × 10
 #>    fam_ID    m_phenotype2 f_phenotype2 s1_phenotype2 m_phenotype2_status
 #>    <chr>            <dbl>        <dbl>         <dbl> <lgl>              
-#>  1 fam_ID_1        -0.665      -0.928         -0.751 FALSE              
-#>  2 fam_ID_2        -0.587       0.732         -0.109 FALSE              
-#>  3 fam_ID_3         1.08       -0.769         -0.565 FALSE              
-#>  4 fam_ID_4        -1.52        0.369          0.487 FALSE              
-#>  5 fam_ID_5        -0.788       0.773         -0.322 FALSE              
-#>  6 fam_ID_6        -1.01       -0.304         -1.47  FALSE              
-#>  7 fam_ID_7         0.426      -0.568          0.251 FALSE              
-#>  8 fam_ID_8         0.418       0.733          1.17  FALSE              
-#>  9 fam_ID_9        -0.419       0.934         -0.139 FALSE              
-#> 10 fam_ID_10       -0.314      -0.0139         0.273 FALSE              
+#>  1 fam_ID_1        0.491        -1.03         0.418  FALSE              
+#>  2 fam_ID_2       -1.00          0.141       -0.605  FALSE              
+#>  3 fam_ID_3        0.991         1.35         0.787  FALSE              
+#>  4 fam_ID_4        0.306         0.373       -0.652  FALSE              
+#>  5 fam_ID_5        0.0785        1.52        -0.0798 FALSE              
+#>  6 fam_ID_6       -0.665        -0.928       -0.751  FALSE              
+#>  7 fam_ID_7       -0.587         0.732       -0.109  FALSE              
+#>  8 fam_ID_8        1.08         -0.769       -0.565  FALSE              
+#>  9 fam_ID_9       -1.52          0.369        0.487  FALSE              
+#> 10 fam_ID_10      -0.788         0.773       -0.322  FALSE              
 #> # ℹ 90 more rows
 #> # ℹ 5 more variables: f_phenotype2_status <lgl>, s1_phenotype2_status <lgl>,
 #> #   m_phenotype2_aoo <dbl>, f_phenotype2_aoo <dbl>, s1_phenotype2_aoo <dbl>
@@ -381,16 +381,16 @@ genetic_corrmat = genetic_corrmat, full_corrmat = full_corrmat, n_sim = 100)
 #> # A tibble: 100 × 10
 #>    fam_ID    m_phenotype3 f_phenotype3 s1_phenotype3 m_phenotype3_status
 #>    <chr>            <dbl>        <dbl>         <dbl> <lgl>              
-#>  1 fam_ID_1        0.816        -1.32         -1.25  FALSE              
-#>  2 fam_ID_2       -0.326         0.230        -0.565 FALSE              
-#>  3 fam_ID_3       -0.900        -0.895        -1.03  FALSE              
-#>  4 fam_ID_4       -0.689         0.190        -1.16  FALSE              
-#>  5 fam_ID_5       -2.11         -0.136        -1.80  FALSE              
-#>  6 fam_ID_6        0.155        -0.248        -1.02  FALSE              
-#>  7 fam_ID_7       -0.0697       -1.64         -0.248 FALSE              
-#>  8 fam_ID_8        0.168         1.24          0.930 FALSE              
-#>  9 fam_ID_9       -0.275         0.337        -0.345 FALSE              
-#> 10 fam_ID_10       0.190        -0.236        -0.617 FALSE              
+#>  1 fam_ID_1        0.0131       -0.574        0.137  FALSE              
+#>  2 fam_ID_2       -0.387         0.634        0.0247 FALSE              
+#>  3 fam_ID_3        2.01         -0.632        1.24   TRUE               
+#>  4 fam_ID_4       -1.67          1.37        -1.10   FALSE              
+#>  5 fam_ID_5        2.31          0.246        1.48   TRUE               
+#>  6 fam_ID_6        0.816        -1.32        -1.25   FALSE              
+#>  7 fam_ID_7       -0.326         0.230       -0.565  FALSE              
+#>  8 fam_ID_8       -0.900        -0.895       -1.03   FALSE              
+#>  9 fam_ID_9       -0.689         0.190       -1.16   FALSE              
+#> 10 fam_ID_10      -2.11         -0.136       -1.80   FALSE              
 #> # ℹ 90 more rows
 #> # ℹ 5 more variables: f_phenotype3_status <lgl>, s1_phenotype3_status <lgl>,
 #> #   m_phenotype3_aoo <dbl>, f_phenotype3_aoo <dbl>, s1_phenotype3_aoo <dbl>
@@ -400,16 +400,16 @@ genetic_corrmat = genetic_corrmat, full_corrmat = full_corrmat, n_sim = 100)
 #> # A tibble: 300 × 9
 #>    fam_ID    indiv_ID   role  lower_phenotype1 upper_phenotype1 lower_phenotype2
 #>    <chr>     <chr>      <chr>            <dbl>            <dbl>            <dbl>
-#>  1 fam_ID_1  fam_ID_1_1 m              -Inf                2.59             -Inf
-#>  2 fam_ID_2  fam_ID_2_1 m              -Inf                1.47             -Inf
-#>  3 fam_ID_3  fam_ID_3_1 m              -Inf                2.43             -Inf
-#>  4 fam_ID_4  fam_ID_4_1 m              -Inf                1.74             -Inf
-#>  5 fam_ID_5  fam_ID_5_1 m              -Inf                2.09             -Inf
-#>  6 fam_ID_6  fam_ID_6_1 m                 1.38             1.38             -Inf
-#>  7 fam_ID_7  fam_ID_7_1 m                 2.30             2.30             -Inf
-#>  8 fam_ID_8  fam_ID_8_1 m              -Inf                1.56             -Inf
-#>  9 fam_ID_9  fam_ID_9_1 m              -Inf                1.47             -Inf
-#> 10 fam_ID_10 fam_ID_10… m              -Inf                1.71             -Inf
+#>  1 fam_ID_1  fam_ID_1_1 m                 1.29             1.29             -Inf
+#>  2 fam_ID_2  fam_ID_2_1 m              -Inf                1.64             -Inf
+#>  3 fam_ID_3  fam_ID_3_1 m              -Inf                1.45             -Inf
+#>  4 fam_ID_4  fam_ID_4_1 m              -Inf                2.13             -Inf
+#>  5 fam_ID_5  fam_ID_5_1 m              -Inf                2.18             -Inf
+#>  6 fam_ID_6  fam_ID_6_1 m              -Inf                1.44             -Inf
+#>  7 fam_ID_7  fam_ID_7_1 m              -Inf                1.54             -Inf
+#>  8 fam_ID_8  fam_ID_8_1 m              -Inf                2.26             -Inf
+#>  9 fam_ID_9  fam_ID_9_1 m              -Inf                1.81             -Inf
+#> 10 fam_ID_10 fam_ID_10… m              -Inf                2.22             -Inf
 #> # ℹ 290 more rows
 #> # ℹ 3 more variables: upper_phenotype2 <dbl>, lower_phenotype3 <dbl>,
 #> #   upper_phenotype3 <dbl>
@@ -421,16 +421,16 @@ simulate_under_LTM_multi(fam_vec = c(), n_fam = NULL, add_ind = TRUE, n_sim = 15
 #> # A tibble: 150 × 5
 #>    fam_ID    g_phenotype1 o_phenotype1 o_phenotype1_status o_phenotype1_aoo
 #>    <chr>            <dbl>        <dbl> <lgl>                          <dbl>
-#>  1 fam_ID_1        0.802       1.78    TRUE                              56
-#>  2 fam_ID_2       -0.201      -0.538   FALSE                             25
-#>  3 fam_ID_3       -0.452       0.795   FALSE                             33
-#>  4 fam_ID_4        0.236       0.130   FALSE                             40
-#>  5 fam_ID_5       -1.40       -1.36    FALSE                             15
-#>  6 fam_ID_6       -0.113       0.0800  FALSE                             18
-#>  7 fam_ID_7        0.0234      0.759   FALSE                             22
-#>  8 fam_ID_8        0.298       1.39    TRUE                              73
-#>  9 fam_ID_9        0.976       1.37    TRUE                              74
-#> 10 fam_ID_10      -0.236      -0.00616 FALSE                             36
+#>  1 fam_ID_1       -0.437       -0.0939 FALSE                             15
+#>  2 fam_ID_2       -0.898       -0.937  FALSE                             27
+#>  3 fam_ID_3       -0.144       -0.293  FALSE                             36
+#>  4 fam_ID_4       -0.492       -2.29   FALSE                             34
+#>  5 fam_ID_5        1.21        -0.194  FALSE                             35
+#>  6 fam_ID_6       -0.331       -0.384  FALSE                             22
+#>  7 fam_ID_7        1.62         1.09   FALSE                             24
+#>  8 fam_ID_8        0.377       -0.485  FALSE                             12
+#>  9 fam_ID_9       -0.0210      -0.167  FALSE                             15
+#> 10 fam_ID_10       0.0714      -0.639  FALSE                             30
 #> # ℹ 140 more rows
 #> 
 #> 
@@ -439,16 +439,16 @@ simulate_under_LTM_multi(fam_vec = c(), n_fam = NULL, add_ind = TRUE, n_sim = 15
 #> # A tibble: 150 × 5
 #>    fam_ID    g_phenotype2 o_phenotype2 o_phenotype2_status o_phenotype2_aoo
 #>    <chr>            <dbl>        <dbl> <lgl>                          <dbl>
-#>  1 fam_ID_1         0.117       -1.22  FALSE                             24
-#>  2 fam_ID_2        -1.12        -0.290 FALSE                             25
-#>  3 fam_ID_3        -0.599       -0.880 FALSE                             33
-#>  4 fam_ID_4         0.133       -1.00  FALSE                             40
-#>  5 fam_ID_5         0.936       -0.556 FALSE                             15
-#>  6 fam_ID_6         0.322        1.03  FALSE                             18
-#>  7 fam_ID_7         0.227       -0.982 FALSE                             22
-#>  8 fam_ID_8         1.21         1.55  TRUE                              63
-#>  9 fam_ID_9        -0.288       -0.722 FALSE                             36
-#> 10 fam_ID_10       -1.47        -2.21  FALSE                             36
+#>  1 fam_ID_1        0.103       -0.0641 FALSE                             15
+#>  2 fam_ID_2        0.523        0.384  FALSE                             27
+#>  3 fam_ID_3       -0.482       -0.886  FALSE                             36
+#>  4 fam_ID_4        0.565        1.10   FALSE                             34
+#>  5 fam_ID_5        0.271       -0.645  FALSE                             35
+#>  6 fam_ID_6       -0.946       -0.905  FALSE                             22
+#>  7 fam_ID_7       -0.0989      -0.0752 FALSE                             24
+#>  8 fam_ID_8        0.802        1.78   TRUE                              56
+#>  9 fam_ID_9       -0.201       -0.538  FALSE                             15
+#> 10 fam_ID_10      -0.452        0.795  FALSE                             30
 #> # ℹ 140 more rows
 #> 
 #> 
@@ -457,16 +457,16 @@ simulate_under_LTM_multi(fam_vec = c(), n_fam = NULL, add_ind = TRUE, n_sim = 15
 #> # A tibble: 150 × 5
 #>    fam_ID    g_phenotype3 o_phenotype3 o_phenotype3_status o_phenotype3_aoo
 #>    <chr>            <dbl>        <dbl> <lgl>                          <dbl>
-#>  1 fam_ID_1       -0.0210     -0.167   FALSE                             24
-#>  2 fam_ID_2        0.0714     -0.639   FALSE                             25
-#>  3 fam_ID_3        0.0743      0.575   FALSE                             33
-#>  4 fam_ID_4       -0.551      -0.739   FALSE                             40
-#>  5 fam_ID_5        0.209       1.99    TRUE                              50
-#>  6 fam_ID_6       -0.107      -0.286   FALSE                             18
-#>  7 fam_ID_7        0.210      -0.00283 FALSE                             22
-#>  8 fam_ID_8       -0.975      -2.34    FALSE                             17
-#>  9 fam_ID_9        0.0187     -0.440   FALSE                             36
-#> 10 fam_ID_10      -0.297      -0.601   FALSE                             36
+#>  1 fam_ID_1       -0.356      -0.0968  FALSE                             15
+#>  2 fam_ID_2       -0.278      -1.13    FALSE                             27
+#>  3 fam_ID_3        1.12        1.96    TRUE                              51
+#>  4 fam_ID_4        1.11        0.524   FALSE                             34
+#>  5 fam_ID_5        0.379       0.772   FALSE                             35
+#>  6 fam_ID_6        0.0283     -0.00122 FALSE                             22
+#>  7 fam_ID_7        0.248       0.807   FALSE                             24
+#>  8 fam_ID_8        0.117      -1.22    FALSE                             12
+#>  9 fam_ID_9       -1.12       -0.290   FALSE                             15
+#> 10 fam_ID_10      -0.599      -0.880   FALSE                             30
 #> # ℹ 140 more rows
 #> 
 #> 
@@ -474,16 +474,16 @@ simulate_under_LTM_multi(fam_vec = c(), n_fam = NULL, add_ind = TRUE, n_sim = 15
 #> # A tibble: 150 × 9
 #>    fam_ID    indiv_ID   role  lower_phenotype1 upper_phenotype1 lower_phenotype2
 #>    <chr>     <chr>      <chr>            <dbl>            <dbl>            <dbl>
-#>  1 fam_ID_1  fam_ID_1_1 o                 1.78             1.78          -Inf   
-#>  2 fam_ID_2  fam_ID_2_1 o              -Inf                3.03          -Inf   
-#>  3 fam_ID_3  fam_ID_3_1 o              -Inf                2.72          -Inf   
-#>  4 fam_ID_4  fam_ID_4_1 o              -Inf                2.43          -Inf   
-#>  5 fam_ID_5  fam_ID_5_1 o              -Inf                3.38          -Inf   
-#>  6 fam_ID_6  fam_ID_6_1 o              -Inf                3.28          -Inf   
-#>  7 fam_ID_7  fam_ID_7_1 o              -Inf                3.14          -Inf   
-#>  8 fam_ID_8  fam_ID_8_1 o                 1.38             1.38             1.56
-#>  9 fam_ID_9  fam_ID_9_1 o                 1.37             1.37          -Inf   
-#> 10 fam_ID_10 fam_ID_10… o              -Inf                2.59          -Inf   
+#>  1 fam_ID_1  fam_ID_1_1 o                 -Inf             3.38          -Inf   
+#>  2 fam_ID_2  fam_ID_2_1 o                 -Inf             2.95          -Inf   
+#>  3 fam_ID_3  fam_ID_3_1 o                 -Inf             2.59          -Inf   
+#>  4 fam_ID_4  fam_ID_4_1 o                 -Inf             2.68          -Inf   
+#>  5 fam_ID_5  fam_ID_5_1 o                 -Inf             2.63          -Inf   
+#>  6 fam_ID_6  fam_ID_6_1 o                 -Inf             3.14          -Inf   
+#>  7 fam_ID_7  fam_ID_7_1 o                 -Inf             3.06          -Inf   
+#>  8 fam_ID_8  fam_ID_8_1 o                 -Inf             3.48             1.78
+#>  9 fam_ID_9  fam_ID_9_1 o                 -Inf             3.38          -Inf   
+#> 10 fam_ID_10 fam_ID_10… o                 -Inf             2.83          -Inf   
 #> # ℹ 140 more rows
 #> # ℹ 3 more variables: upper_phenotype2 <dbl>, lower_phenotype3 <dbl>,
 #> #   upper_phenotype3 <dbl>

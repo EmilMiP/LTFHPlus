@@ -183,18 +183,18 @@ using one of two possible formats.
 simulate_under_LTM()
 #> $sim_obs
 #> # A tibble: 1,000 × 26
-#>    fam_ID        g       o       m       f      s1     mgm    mgf    pgm     pgf
-#>    <chr>     <dbl>   <dbl>   <dbl>   <dbl>   <dbl>   <dbl>  <dbl>  <dbl>   <dbl>
-#>  1 fam_ID…  0.882   0.658   0.420   1.04    0.375   0.691   1.36   0.128 -0.105 
-#>  2 fam_ID…  1.25    0.743  -0.252   1.76    1.32    1.61    1.55   0.145  1.87  
-#>  3 fam_ID… -0.0854 -0.203   1.15   -1.09   -0.0995  0.0126  1.41  -1.63   0.793 
-#>  4 fam_ID…  0.641   1.97    2.21   -0.0599 -0.149  -0.0414  1.31   0.929 -1.77  
-#>  5 fam_ID… -0.646  -1.05    0.0164 -0.362  -0.891   0.119  -1.72  -0.754  0.524 
-#>  6 fam_ID… -0.262  -0.616   0.527   0.297   0.313  -0.324   1.74   1.31   0.0850
-#>  7 fam_ID…  0.0423  0.674   0.809  -0.328   1.61    0.301  -1.36  -2.44  -0.985 
-#>  8 fam_ID…  0.177  -0.510  -0.135  -0.179  -1.15    0.0461 -0.223 -0.215 -0.683 
-#>  9 fam_ID…  0.605  -0.0532 -0.0695  1.04    0.605   1.15   -0.285 -0.640  0.361 
-#> 10 fam_ID…  1.28    1.15    0.298  -0.399   0.930   0.557   0.870 -0.143  0.919 
+#>    fam_ID        g      o      m       f     s1     mgm     mgf      pgm     pgf
+#>    <chr>     <dbl>  <dbl>  <dbl>   <dbl>  <dbl>   <dbl>   <dbl>    <dbl>   <dbl>
+#>  1 fam_ID…  1.37    2.47  -0.183  0.229  -0.631 -0.995  -0.341  -0.363    0.229 
+#>  2 fam_ID…  1.03    1.25   1.13   2.69    1.37  -0.425  -0.630   0.0554   0.456 
+#>  3 fam_ID…  1.33    1.06   0.620 -0.656   1.81  -0.943   0.975  -0.335    1.64  
+#>  4 fam_ID… -1.40   -0.564 -1.09  -1.76   -3.10  -0.871   0.158  -1.16    -0.635 
+#>  5 fam_ID… -0.915  -1.11  -0.458  0.0783 -0.845 -0.295   0.529  -1.02     0.396 
+#>  6 fam_ID…  1.07    0.921  1.34   1.07    2.16   1.47    0.352   0.401    0.0716
+#>  7 fam_ID…  0.579  -0.386 -1.12   1.05    1.41  -0.0144  0.0586 -0.00135 -0.986 
+#>  8 fam_ID…  0.105  -1.27  -0.231 -0.599   0.381  0.855   2.41   -0.759   -0.848 
+#>  9 fam_ID… -0.0266  1.30  -0.954  1.05   -1.15  -1.07   -1.41    0.0881  -0.283 
+#> 10 fam_ID…  0.567   0.447  0.361  0.463  -1.00   1.23    2.17    0.870    0.335 
 #> # ℹ 990 more rows
 #> # ℹ 16 more variables: o_status <lgl>, m_status <lgl>, f_status <lgl>,
 #> #   s1_status <lgl>, mgm_status <lgl>, mgf_status <lgl>, pgm_status <lgl>,
@@ -205,16 +205,16 @@ simulate_under_LTM()
 #> # A tibble: 8,000 × 5
 #>    fam_ID    indiv_ID    role    lower upper
 #>    <chr>     <chr>       <chr>   <dbl> <dbl>
-#>  1 fam_ID_1  fam_ID_1_1  o     -Inf     2.63
-#>  2 fam_ID_2  fam_ID_2_1  o     -Inf     2.83
-#>  3 fam_ID_3  fam_ID_3_1  o     -Inf     3.03
-#>  4 fam_ID_4  fam_ID_4_1  o        1.97  1.97
-#>  5 fam_ID_5  fam_ID_5_1  o     -Inf     2.95
-#>  6 fam_ID_6  fam_ID_6_1  o     -Inf     3.06
-#>  7 fam_ID_7  fam_ID_7_1  o     -Inf     3.48
-#>  8 fam_ID_8  fam_ID_8_1  o     -Inf     2.76
-#>  9 fam_ID_9  fam_ID_9_1  o     -Inf     2.47
-#> 10 fam_ID_10 fam_ID_10_1 o     -Inf     2.99
+#>  1 fam_ID_1  fam_ID_1_1  o        2.47  2.47
+#>  2 fam_ID_2  fam_ID_2_1  o     -Inf     3.42
+#>  3 fam_ID_3  fam_ID_3_1  o     -Inf     3.48
+#>  4 fam_ID_4  fam_ID_4_1  o     -Inf     3.35
+#>  5 fam_ID_5  fam_ID_5_1  o     -Inf     2.83
+#>  6 fam_ID_6  fam_ID_6_1  o     -Inf     3.28
+#>  7 fam_ID_7  fam_ID_7_1  o     -Inf     3.52
+#>  8 fam_ID_8  fam_ID_8_1  o     -Inf     2.51
+#>  9 fam_ID_9  fam_ID_9_1  o        1.30  1.30
+#> 10 fam_ID_10 fam_ID_10_1 o     -Inf     3.28
 #> # ℹ 7,990 more rows
 #> 
 
@@ -227,18 +227,18 @@ simulate_under_LTM(fam_vec = NULL, n_fam = stats::setNames(c(1,1,1,2,2),
 c("m","mgm","mgf","s","mhs")))
 #> $sim_obs
 #> # A tibble: 1,000 × 26
-#>    fam_ID          g       o      m    mgm    mgf      s1     s2   mhs1    mhs2
-#>    <chr>       <dbl>   <dbl>  <dbl>  <dbl>  <dbl>   <dbl>  <dbl>  <dbl>   <dbl>
-#>  1 fam_ID_1  -0.261   0.0258 -0.465  0.130 -0.641 -0.572  -1.64  -2.22  -1.36  
-#>  2 fam_ID_2   0.994   0.687  -0.630  0.627  0.690  0.888   1.54  -1.07   1.27  
-#>  3 fam_ID_3  -0.978  -1.26   -1.85  -0.925 -1.66   0.0732  0.265  0.850  0.288 
-#>  4 fam_ID_4  -0.575  -0.0307 -0.518  0.896  1.84  -1.83   -2.19  -2.20  -1.32  
-#>  5 fam_ID_5   0.922   0.398  -0.550 -0.208  1.80  -0.201   0.518  2.19  -0.340 
-#>  6 fam_ID_6   0.922   0.259   1.38   0.640 -0.549  0.395   1.39   0.890  0.137 
-#>  7 fam_ID_7  -0.0667 -0.824  -0.373 -0.910  1.05   0.309  -0.708 -0.486 -2.02  
-#>  8 fam_ID_8  -0.293   1.72    0.246 -1.24  -0.732  0.901   0.410 -0.135  0.562 
-#>  9 fam_ID_9  -0.356  -1.85    0.575  0.674 -0.673  0.366   1.12   0.130  0.0916
-#> 10 fam_ID_10 -1.55   -0.235  -0.866 -0.376  1.12  -1.08   -0.982 -0.970 -1.42  
+#>    fam_ID        g       o       m    mgm     mgf       s1      s2   mhs1   mhs2
+#>    <chr>     <dbl>   <dbl>   <dbl>  <dbl>   <dbl>    <dbl>   <dbl>  <dbl>  <dbl>
+#>  1 fam_ID…  0.157   0.329   0.480  -0.843 -0.496  -0.186   -0.0217 -0.439 -0.507
+#>  2 fam_ID… -1.56   -1.24   -1.71   -0.222 -1.46   -0.478    0.175  -1.23   0.176
+#>  3 fam_ID… -0.384  -0.0760 -1.77   -1.10  -1.15   -1.59    -0.910  -0.531 -0.386
+#>  4 fam_ID…  0.513   0.187  -0.0519  0.292 -0.772   1.40     0.868  -1.20   0.507
+#>  5 fam_ID… -1.29   -1.91   -2.06   -1.14   0.0605  0.00188 -0.841  -0.475 -2.38 
+#>  6 fam_ID… -0.0984 -0.642  -0.802   1.44  -2.50   -1.07     0.933   0.399 -2.62 
+#>  7 fam_ID… -2.20   -1.99   -1.54   -0.535 -0.358  -1.94    -2.01   -2.52  -1.31 
+#>  8 fam_ID… -0.323  -0.311  -1.40   -0.208 -0.146  -0.827    1.02   -0.537 -1.07 
+#>  9 fam_ID…  0.483   3.10    1.20   -0.364 -0.805   0.350    0.550  -0.420  0.235
+#> 10 fam_ID… -0.503  -1.27    0.730   1.66   1.91   -0.120   -0.352   0.926  0.465
 #> # ℹ 990 more rows
 #> # ℹ 16 more variables: o_status <lgl>, m_status <lgl>, mgm_status <lgl>,
 #> #   mgf_status <lgl>, s1_status <lgl>, s2_status <lgl>, mhs1_status <lgl>,
@@ -249,16 +249,16 @@ c("m","mgm","mgf","s","mhs")))
 #> # A tibble: 8,000 × 5
 #>    fam_ID    indiv_ID    role    lower upper
 #>    <chr>     <chr>       <chr>   <dbl> <dbl>
-#>  1 fam_ID_1  fam_ID_1_1  o     -Inf     2.91
-#>  2 fam_ID_2  fam_ID_2_1  o     -Inf     3.03
-#>  3 fam_ID_3  fam_ID_3_1  o     -Inf     2.55
+#>  1 fam_ID_1  fam_ID_1_1  o     -Inf     3.35
+#>  2 fam_ID_2  fam_ID_2_1  o     -Inf     2.59
+#>  3 fam_ID_3  fam_ID_3_1  o     -Inf     3.42
 #>  4 fam_ID_4  fam_ID_4_1  o     -Inf     3.52
-#>  5 fam_ID_5  fam_ID_5_1  o     -Inf     3.10
-#>  6 fam_ID_6  fam_ID_6_1  o     -Inf     3.31
-#>  7 fam_ID_7  fam_ID_7_1  o     -Inf     2.91
-#>  8 fam_ID_8  fam_ID_8_1  o        1.71  1.71
-#>  9 fam_ID_9  fam_ID_9_1  o     -Inf     3.06
-#> 10 fam_ID_10 fam_ID_10_1 o     -Inf     3.17
+#>  5 fam_ID_5  fam_ID_5_1  o     -Inf     2.87
+#>  6 fam_ID_6  fam_ID_6_1  o     -Inf     2.87
+#>  7 fam_ID_7  fam_ID_7_1  o     -Inf     2.95
+#>  8 fam_ID_8  fam_ID_8_1  o     -Inf     2.59
+#>  9 fam_ID_9  fam_ID_9_1  o        3.10  3.10
+#> 10 fam_ID_10 fam_ID_10_1 o     -Inf     3.10
 #> # ℹ 7,990 more rows
 #> 
 
@@ -266,34 +266,34 @@ simulate_under_LTM(fam_vec = c("m","f","s1"), n_fam = NULL, add_ind = FALSE,
 genetic_corrmat = genetic_corrmat, full_corrmat = full_corrmat, n_sim = 200)
 #> $sim_obs
 #> # A tibble: 200 × 10
-#>    fam_ID       m        f     s1 m_status f_status s1_status m_aoo f_aoo s1_aoo
-#>    <chr>    <dbl>    <dbl>  <dbl> <lgl>    <lgl>    <lgl>     <dbl> <dbl>  <dbl>
-#>  1 fam_ID… -0.720  0.237   -0.875 FALSE    FALSE    FALSE        43    42     16
-#>  2 fam_ID…  0.615 -0.588   -1.67  FALSE    FALSE    FALSE        37    33     11
-#>  3 fam_ID… -1.09   0.487    1.17  FALSE    FALSE    FALSE        47    55     29
-#>  4 fam_ID… -0.432 -1.35    -0.426 FALSE    FALSE    FALSE        52    49     23
-#>  5 fam_ID… -0.322 -0.00678 -0.851 FALSE    FALSE    FALSE        54    52     32
-#>  6 fam_ID… -0.647  0.157   -0.153 FALSE    FALSE    FALSE        36    46     17
-#>  7 fam_ID… -0.131  1.40     1.86  FALSE    TRUE     TRUE         37    71     54
-#>  8 fam_ID…  0.767  0.572    0.391 FALSE    FALSE    FALSE        44    46     26
-#>  9 fam_ID… -0.557 -0.578   -1.14  FALSE    FALSE    FALSE        59    62     38
-#> 10 fam_ID…  0.720 -0.390   -2.12  FALSE    FALSE    FALSE        53    51     30
+#>    fam_ID        m      f      s1 m_status f_status s1_status m_aoo f_aoo s1_aoo
+#>    <chr>     <dbl>  <dbl>   <dbl> <lgl>    <lgl>    <lgl>     <dbl> <dbl>  <dbl>
+#>  1 fam_ID_1 -1.80  -0.155 -0.625  FALSE    FALSE    FALSE        49    55     26
+#>  2 fam_ID_2 -0.384  0.272 -1.45   FALSE    FALSE    FALSE        46    45     26
+#>  3 fam_ID_3 -0.571 -1.07  -0.979  FALSE    FALSE    FALSE        52    46     22
+#>  4 fam_ID_4  1.31  -0.456 -0.0634 TRUE     FALSE    FALSE        83    46     18
+#>  5 fam_ID_5  0.326  0.155 -0.851  FALSE    FALSE    FALSE        62    55     37
+#>  6 fam_ID_6  0.322  0.812  0.264  FALSE    FALSE    FALSE        53    64     35
+#>  7 fam_ID_7  1.40   1.31   1.55   TRUE     TRUE     TRUE         71    83     63
+#>  8 fam_ID_8  1.22   0.179  0.606  FALSE    FALSE    FALSE        44    39     16
+#>  9 fam_ID_9  0.314  1.20   1.79   FALSE    FALSE    TRUE         39    41     56
+#> 10 fam_ID_… -1.05  -0.354 -0.909  FALSE    FALSE    FALSE        39    38     14
 #> # ℹ 190 more rows
 #> 
 #> $thresholds
 #> # A tibble: 600 × 5
-#>    fam_ID    indiv_ID    role  lower upper
-#>    <chr>     <chr>       <chr> <dbl> <dbl>
-#>  1 fam_ID_1  fam_ID_1_1  m      -Inf  2.30
-#>  2 fam_ID_2  fam_ID_2_1  m      -Inf  2.55
-#>  3 fam_ID_3  fam_ID_3_1  m      -Inf  2.13
-#>  4 fam_ID_4  fam_ID_4_1  m      -Inf  1.93
-#>  5 fam_ID_5  fam_ID_5_1  m      -Inf  1.85
-#>  6 fam_ID_6  fam_ID_6_1  m      -Inf  2.59
-#>  7 fam_ID_7  fam_ID_7_1  m      -Inf  2.55
-#>  8 fam_ID_8  fam_ID_8_1  m      -Inf  2.26
-#>  9 fam_ID_9  fam_ID_9_1  m      -Inf  1.68
-#> 10 fam_ID_10 fam_ID_10_1 m      -Inf  1.89
+#>    fam_ID    indiv_ID    role    lower upper
+#>    <chr>     <chr>       <chr>   <dbl> <dbl>
+#>  1 fam_ID_1  fam_ID_1_1  m     -Inf     2.05
+#>  2 fam_ID_2  fam_ID_2_1  m     -Inf     2.18
+#>  3 fam_ID_3  fam_ID_3_1  m     -Inf     1.93
+#>  4 fam_ID_4  fam_ID_4_1  m        1.31  1.31
+#>  5 fam_ID_5  fam_ID_5_1  m     -Inf     1.59
+#>  6 fam_ID_6  fam_ID_6_1  m     -Inf     1.89
+#>  7 fam_ID_7  fam_ID_7_1  m        1.41  1.41
+#>  8 fam_ID_8  fam_ID_8_1  m     -Inf     2.26
+#>  9 fam_ID_9  fam_ID_9_1  m     -Inf     2.47
+#> 10 fam_ID_10 fam_ID_10_1 m     -Inf     2.47
 #> # ℹ 590 more rows
 #> 
 
@@ -304,32 +304,32 @@ n_sim = 200, pop_prev = 0.05)
 #> # A tibble: 200 × 5
 #>    fam_ID         g       o o_status o_aoo
 #>    <chr>      <dbl>   <dbl> <lgl>    <dbl>
-#>  1 fam_ID_1  -0.396 -1.13   FALSE       15
-#>  2 fam_ID_2   0.213  0.0171 FALSE       24
-#>  3 fam_ID_3  -1.04  -1.49   FALSE       23
-#>  4 fam_ID_4  -0.856 -0.870  FALSE       21
-#>  5 fam_ID_5  -0.382 -0.635  FALSE       20
-#>  6 fam_ID_6  -0.242  0.398  FALSE       29
-#>  7 fam_ID_7  -0.219  0.939  FALSE       26
-#>  8 fam_ID_8   0.419  0.731  FALSE       34
-#>  9 fam_ID_9  -0.681 -0.551  FALSE       16
-#> 10 fam_ID_10  0.260 -0.0593 FALSE       34
+#>  1 fam_ID_1   0.727  1.12   FALSE       25
+#>  2 fam_ID_2   1.07   2.42   TRUE        46
+#>  3 fam_ID_3   1.71   1.31   FALSE       39
+#>  4 fam_ID_4  -0.257  0.388  FALSE       27
+#>  5 fam_ID_5  -1.17  -1.66   FALSE       13
+#>  6 fam_ID_6  -0.639 -0.0206 FALSE       15
+#>  7 fam_ID_7   0.315  0.115  FALSE       10
+#>  8 fam_ID_8  -0.397 -0.277  FALSE       24
+#>  9 fam_ID_9   0.556  0.633  FALSE       39
+#> 10 fam_ID_10  0.932  1.77   TRUE        69
 #> # ℹ 190 more rows
 #> 
 #> $thresholds
 #> # A tibble: 200 × 5
-#>    fam_ID    indiv_ID    role  lower upper
-#>    <chr>     <chr>       <chr> <dbl> <dbl>
-#>  1 fam_ID_1  fam_ID_1_1  o      -Inf  3.57
-#>  2 fam_ID_2  fam_ID_2_1  o      -Inf  3.26
-#>  3 fam_ID_3  fam_ID_3_1  o      -Inf  3.30
-#>  4 fam_ID_4  fam_ID_4_1  o      -Inf  3.37
-#>  5 fam_ID_5  fam_ID_5_1  o      -Inf  3.40
-#>  6 fam_ID_6  fam_ID_6_1  o      -Inf  3.09
-#>  7 fam_ID_7  fam_ID_7_1  o      -Inf  3.19
-#>  8 fam_ID_8  fam_ID_8_1  o      -Inf  2.90
-#>  9 fam_ID_9  fam_ID_9_1  o      -Inf  3.54
-#> 10 fam_ID_10 fam_ID_10_1 o      -Inf  2.90
+#>    fam_ID    indiv_ID    role    lower upper
+#>    <chr>     <chr>       <chr>   <dbl> <dbl>
+#>  1 fam_ID_1  fam_ID_1_1  o     -Inf     3.23
+#>  2 fam_ID_2  fam_ID_2_1  o        2.44  2.44
+#>  3 fam_ID_3  fam_ID_3_1  o     -Inf     2.71
+#>  4 fam_ID_4  fam_ID_4_1  o     -Inf     3.16
+#>  5 fam_ID_5  fam_ID_5_1  o     -Inf     3.63
+#>  6 fam_ID_6  fam_ID_6_1  o     -Inf     3.57
+#>  7 fam_ID_7  fam_ID_7_1  o     -Inf     3.73
+#>  8 fam_ID_8  fam_ID_8_1  o     -Inf     3.26
+#>  9 fam_ID_9  fam_ID_9_1  o     -Inf     2.71
+#> 10 fam_ID_10 fam_ID_10_1 o        1.78  1.78
 #> # ℹ 190 more rows
 #> 
 ```

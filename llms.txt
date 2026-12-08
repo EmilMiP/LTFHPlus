@@ -21,12 +21,14 @@ model conditioned on family history, age of onset and sex can be found
 You can install LTFHPlus by:
 
 ``` r
+
 devtools::install_github("EmilMiP/LTFHPlus")
 ```
 
 or for the CRAN version:
 
 ``` r
+
 install.packages("LTFHPlus")
 ```
 

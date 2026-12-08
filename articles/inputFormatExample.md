@@ -36,23 +36,14 @@ family members can also be used. See the documentation for
 for more information.
 
 ``` r
+
  sims <- simulate_under_LTM(fam_vec = c("m","f","s1"),
                             n_fam = NULL, 
                             add_ind = TRUE, 
                             h2 = 0.5, 
                             n_sim = 10, 
                             pop_prev = .05)
-```
 
-    ## Warning: There was 1 warning in `mutate()`.
-    ## ℹ In argument: `max_age = purrr::invoke(pmax, select(., ends_with("_age")))`.
-    ## Caused by warning:
-    ## ! `invoke()` was deprecated in purrr 1.0.0.
-    ## ℹ Please use `exec()` instead.
-    ## ℹ The deprecated feature was likely used in the LTFHPlus package.
-    ##   Please report the issue at <https://github.com/EmilMiP/LTFHPlus/issues>.
-
-``` r
 sims$sim_obs
 ```
 
@@ -73,6 +64,7 @@ sims$sim_obs
     ## #   s1_aoo <dbl>
 
 ``` r
+
 sims$thresholds
 ```
 
@@ -120,6 +112,7 @@ covariance, which only contains the genetic and full liability of the
 index person:
 
 ``` r
+
 # no family members
 construct_covmat(fam_vec = NULL, n_fam = NULL, h2 = .5)
 ```
@@ -143,6 +136,7 @@ The default family contains the index person as well as a father,
 mother, one sibling, both maternal and paternal grandparents.
 
 ``` r
+
 construct_covmat()
 ```
 
@@ -170,6 +164,7 @@ construct_covmat()
 With only a mother and a father
 
 ``` r
+
 construct_covmat(fam_vec = c("m", "f"), h2 = .5)
 ```
 
@@ -194,6 +189,7 @@ members on either the mother’s or father’s side. Assuming there is no
 genetic overlap between the two sides of the family.
 
 ``` r
+
 construct_covmat(fam_vec = c("f", "m", "mgm", "pgm", "mhs1", "phs1", "mau", "pau"), h2 = .5)
 ```
 

@@ -2,6 +2,8 @@
 
 ## Changes in v2.2.0
 
+CRAN release: 2025-11-17
+
 - Added several functions to assist labelling relatives, summarising
   per-family relatives, and summary pedigree information visualisation
   - get_generations()

@@ -1,6 +1,7 @@
 # From CIP and family to LT-FH++ input
 
 ``` r
+
 library(LTFHPlus)
 library(dplyr)
 ```
@@ -18,6 +19,7 @@ columns. **Please note that all values shown here are only for
 illustrative purposes.**
 
 ``` r
+
 n_sim = 10
 tbl = tibble(
   fam_id = paste0("fam", 1:n_sim),
@@ -47,6 +49,7 @@ tbl = tibble(
     ## 10 fam10     10 o         1      1    70       1953    43
 
 ``` r
+
 #### THIS IS DUMMY CIP. DO NOT USE FOR REAL-WORLD DATA USE ####
 CIP = expand.grid(list(age = 1:100,
                        birth_year = 1900:2024,
@@ -73,6 +76,7 @@ CIP = expand.grid(list(age = 1:100,
     ## # ℹ 24,990 more rows
 
 ``` r
+
 #### THIS IS DUMMY CIP. DO NOT USE FOR REAL-WORLD DATA USE ####
 ```
 
@@ -101,6 +105,7 @@ birth year, sex and age that are present in both the `tbl` and `CIP`
 objects. The thresholds can then be assigned in the following way:
 
 ``` r
+
 tbl2 = prepare_LTFHPlus_input(.tbl = tbl,
                               CIP = CIP, 
                               age_col = "age",
@@ -141,6 +146,7 @@ as-is. Parameters can be passed to xgboost through the `bst.params`
 variable.
 
 ``` r
+
 tbl2_xgb = prepare_LTFHPlus_input(.tbl = tbl,
                                  CIP = CIP, 
                                  age_col = "age",
@@ -156,46 +162,20 @@ tbl2_xgb = prepare_LTFHPlus_input(.tbl = tbl,
                                  min_CIP_value = 1e-4)
 ```
 
-    ## [1]  train-rmse:0.040135 
-    ## [2]  train-rmse:0.028111 
-    ## [3]  train-rmse:0.019688 
-    ## [4]  train-rmse:0.013790 
-    ## [5]  train-rmse:0.009659 
-    ## [6]  train-rmse:0.006766 
-    ## [7]  train-rmse:0.004740 
-    ## [8]  train-rmse:0.003321 
-    ## [9]  train-rmse:0.002328 
-    ## [10] train-rmse:0.001632 
-    ## [11] train-rmse:0.001144 
-    ## [12] train-rmse:0.000802 
-    ## [13] train-rmse:0.000563 
-    ## [14] train-rmse:0.000395 
-    ## [15] train-rmse:0.000278 
-    ## [16] train-rmse:0.000196 
-    ## [17] train-rmse:0.000139 
-    ## [18] train-rmse:0.000101 
-    ## [19] train-rmse:0.000075 
-    ## [20] train-rmse:0.000058 
-    ## [21] train-rmse:0.000047 
-    ## [22] train-rmse:0.000041 
-    ## [23] train-rmse:0.000037 
-    ## [24] train-rmse:0.000035 
-    ## [25] train-rmse:0.000034 
-    ## [26] train-rmse:0.000034 
-    ## [27] train-rmse:0.000034 
-    ## [28] train-rmse:0.000034 
-    ## [29] train-rmse:0.000034 
-    ## [30] train-rmse:0.000034
+    ## Warning in throw_err_or_depr_msg("Parameter(s) have been removed from this
+    ## function: ", : Parameter(s) have been removed from this function: params. This
+    ## warning will become an error in a future version.
 
 ``` r
+
 tbl2_xgb
 ```
 
     ## # A tibble: 10 × 13
     ##    fam_id   pid role    sex status   age birth_year   aoo cip_pred event_age
     ##    <chr>  <int> <chr> <int>  <int> <int>      <dbl> <dbl>    <dbl>     <dbl>
-    ##  1 fam1       1 o         0      1    55       1968     4  0.00302         4
-    ##  2 fam5       5 o         0      0     5       2018    NA  0.00401         5
+    ##  1 fam1       1 o         0      1    55       1968     4  0.00299         4
+    ##  2 fam5       5 o         0      0     5       2018    NA  0.00404         5
     ##  3 fam9       9 o         0      1    34       1989    25  0.0240         25
     ##  4 fam6       6 o         1      1    85       1938    34  0.0330         34
     ##  5 fam2       2 o         0      0    43       1980    NA  0.0420         43
@@ -203,7 +183,7 @@ tbl2_xgb
     ##  7 fam10     10 o         1      1    70       1953    43  0.0420         43
     ##  8 fam7       7 o         0      0    44       1979    NA  0.0430         44
     ##  9 fam8       8 o         0      0    61       1962    NA  0.0600         61
-    ## 10 fam3       3 o         1      0    62       1961    NA  0.0609         62
+    ## 10 fam3       3 o         1      0    62       1961    NA  0.0610         62
     ## # ℹ 3 more variables: thr <dbl>, lower <dbl>, upper <dbl>
 
 ### Estimating liabilities

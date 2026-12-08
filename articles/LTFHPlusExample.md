@@ -3,6 +3,7 @@
 First, we will load the packages that we will need for the example:
 
 ``` r
+
 library(LTFHPlus)
 library(dplyr)
 library(MASS)
@@ -24,12 +25,12 @@ age or age of onset, sex, and birth year for each family member, and
 finally cumulative incidence proportions (CIPs). The more detailed
 cumulative incidence proportions, the better. In the LT-FH++ paper, we
 used CIPs that were stratified by birth year and sex and fixed the upper
-and lower liability threshold for cases to $\Phi(1 - CIP)$, since it
+and lower liability threshold for cases to $`\Phi(1 - CIP)`$, since it
 provided a very accurate estimate for the full liability. Each CIP curve
 was a function of age, where age represented the age of onset or the
 current age of a control. If less detailed information, such as CIPs
 stratified by sex, but not birth year, we recommend setting the lower
-threshold to be $\Phi(1 - CIP)$ and the upper limit to infinity for
+threshold to be $`\Phi(1 - CIP)`$ and the upper limit to infinity for
 cases. With this information, the thresholds needed for the
 age-dependent liability threshold model can be assigned. We have
 provided a function called `prepare_LTFHPlus_input` that can help users
@@ -54,23 +55,13 @@ formatted input that is ready to be input to estimate the genetic
 liability.
 
 ``` r
+
 sims <- simulate_under_LTM(fam_vec = c("m","f","s1"), 
                            n_fam = NULL, 
                            add_ind = TRUE, 
                            h2 = h2, 
                            n_sim = 10, 
                            pop_prev = .1)
-```
-
-    ## Warning: There was 1 warning in `mutate()`.
-    ## ℹ In argument: `max_age = purrr::invoke(pmax, select(., ends_with("_age")))`.
-    ## Caused by warning:
-    ## ! `invoke()` was deprecated in purrr 1.0.0.
-    ## ℹ Please use `exec()` instead.
-    ## ℹ The deprecated feature was likely used in the LTFHPlus package.
-    ##   Please report the issue at <https://github.com/EmilMiP/LTFHPlus/issues>.
-
-``` r
 sims
 ```
 
@@ -113,7 +104,7 @@ real-world data, the `indiv_id` is usually some pseudonymized identifier
 unique to each individual. There is total freedom to set `fam_id` to
 whatever, as long as it is unique to each family. One choice could be
 the pseudonymized identifier for the index person in a family, or simply
-numerate the families from $1$ to the total number of families. Next,
+numerate the families from $`1`$ to the total number of families. Next,
 `role` identifies each family member’s relationship to the index person.
 They follow a system shown in the documentation for `construct_covmat`.
 If a family member does not fit one of the shown, a suitable covariance
@@ -135,10 +126,10 @@ the true underlying liabilities, simulated ages and onset ages. etc..
 The values in `thresholds` are ready to be used in
 [`estimate_liability()`](https://emilmip.github.io/LTFHPlus/reference/estimate_liability.md).
 Generating this input from ones own register data can be tedious, as it
-requires identifying parents (role for parents are $m$ and $f$), then
-one can identify siblings (roles for siblings are $s1,s2,etc.$), and so
-on for all available roles. The available roles can be seen in the
-documentation for
+requires identifying parents (role for parents are $`m`$ and $`f`$),
+then one can identify siblings (roles for siblings are
+$`s1, s2, etc.`$), and so on for all available roles. The available
+roles can be seen in the documentation for
 [`estimate_liability()`](https://emilmip.github.io/LTFHPlus/reference/estimate_liability.md).
 
 ### Running LT-FH++
@@ -153,6 +144,7 @@ framework also allows for easy use on high performance computing (HPC)
 clusters. In this example, we will utilize 4 threads.
 
 ``` r
+
 #Setting up parallelization backend
 plan(tweak(multisession, workers = nthreads))
 #performs LT-FH++ analysis
@@ -166,6 +158,7 @@ simu_liab = estimate_liability(.tbl = sims$thresholds,
     ## The number of workers is 4
 
 ``` r
+
 simu_liab
 ```
 

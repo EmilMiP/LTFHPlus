@@ -1,6 +1,7 @@
 # LT-FH++ Graph Example
 
 ``` r
+
 library(LTFHPlus)
 library(dplyr)
 library(igraph)
@@ -14,7 +15,7 @@ starts to become very difficult once further degrees of relatives needs
 to be identified. Other R packages, such as *Kinship2* or *FamAgg*,
 allows users to manipulate pedigrees and perform certain actions and
 calculations on them, however, to the best of our knowledge, they do not
-allow one to find all relatives of degree $n$ or closer of a given
+allow one to find all relatives of degree $`n`$ or closer of a given
 individual. This particular problem is core to LT-FH++, as the family
 members of a proband (often the genotyped individual) will need to be
 identified as well as the family members’ mutual kinship coefficient for
@@ -49,6 +50,7 @@ function. It is possible to construct the graph without this information
 and only construct the desired families.
 
 ``` r
+
 # example of register trio input
 family = tribble(
   ~id, ~momcol, ~dadcol,
@@ -94,6 +96,7 @@ family = tribble(
     ## 17 hsmucousin hsmuncleW hsmuncle
 
 ``` r
+
 # random thresholds to store as attributes
 thrs =  tibble(
  id = family %>% select(1:3) %>% unlist() %>% unique(),
@@ -122,6 +125,7 @@ With the above input, we can construct the graph for the population
 specified in `family` and attach the information in `thrs`:
 
 ``` r
+
 graph = prepare_graph(.tbl = family, 
                       node_attributes = thrs,
                       fcol = "dadcol",
@@ -130,9 +134,9 @@ graph = prepare_graph(.tbl = family,
 graph
 ```
 
-    ## IGRAPH eec4070 DN-- 31 44 -- 
+    ## IGRAPH a400a3e DN-- 31 44 -- 
     ## + attr: name (v/c), lower (v/n), upper (v/n)
-    ## + edges from eec4070 (vertex names):
+    ## + edges from a400a3e (vertex names):
     ##  [1] dad     ->pid        mom     ->pid        dad     ->sib       
     ##  [4] mom     ->sib        dad2    ->mhs        mom     ->mhs       
     ##  [7] dad     ->phs        mom2    ->phs        mgf     ->mom       
@@ -148,13 +152,13 @@ the `family` object and attributes (attr) from `thrs`. The package
 *igraph* can be used to do any manipulation of the object `graph`. The
 object `graph` only contains a single family in this example, however,
 it could just as easily contain the entirety of the danish CPR register,
-totalling more than $10$ million individuals. We can create a local
+totalling more than $`10`$ million individuals. We can create a local
 graph (formally, a neighborhood sub-graph) around a proband, only
-including individuals that are within $n$ steps of said proband. The $n$
-steps correspond to $n$ degree relatives, such that $n = 1$ yields all
-first degree relatives, $n = 2$ yields all second degree relatives,
-etc.. From this local graph, we can construct a kinship matrix and the
-covariance matrix required by
+including individuals that are within $`n`$ steps of said proband. The
+$`n`$ steps correspond to $`n`$ degree relatives, such that $`n = 1`$
+yields all first degree relatives, $`n = 2`$ yields all second degree
+relatives, etc.. From this local graph, we can construct a kinship
+matrix and the covariance matrix required by
 [`estimate_liability()`](https://emilmip.github.io/LTFHPlus/reference/estimate_liability.md).
 
 ### Extracting local graphs
@@ -165,6 +169,7 @@ local graphs around each of the genotyped individuals. Here, we simply
 use every individual for the illustration:
 
 ``` r
+
 genotyped_ids = V(graph)$name
 
 family_graphs = tibble(
@@ -183,6 +188,7 @@ We can construct a kinship matrix for a local graph in the following
 way:
 
 ``` r
+
 get_kinship(family_graphs$fam_graph[[1]], h2 = 1, index_id = family_graphs$pid[1])
 ```
 
@@ -210,17 +216,18 @@ third degree relation.
 With the object `family_graphs`, we have constructed an object with the
 required information and format for estimating the genetic liabilities
 of a list of probands. We have automatically extracted the family
-present for a given proband up to degree $2$ (can be generalised to any
-integer $n$), which allows us to construct the kinship matrix. Next, we
-have attached the lower and upper threshold for each individual during
-the construction of the graph, and as such follow the indivdual in
-whatever local graph they are a part of. Finally, we need a
-liability-scale heritability. We will simply use $h^{2} = 0.5$ for
+present for a given proband up to degree $`2`$ (can be generalised to
+any integer $`n`$), which allows us to construct the kinship matrix.
+Next, we have attached the lower and upper threshold for each individual
+during the construction of the graph, and as such follow the indivdual
+in whatever local graph they are a part of. Finally, we need a
+liability-scale heritability. We will simply use $`h^2 = 0.5`$ for
 illustrative purposes. We will use
 [`estimate_liability()`](https://emilmip.github.io/LTFHPlus/reference/estimate_liability.md)
 in the folling way:
 
 ``` r
+
 ltfhpp = estimate_liability(
   family_graphs = family_graphs,
   h2 = .5,

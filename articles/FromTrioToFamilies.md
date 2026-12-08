@@ -1,6 +1,7 @@
 # From trio information to full families
 
 ``` r
+
 library(LTFHPlus)
 library(dplyr)
 library(igraph)
@@ -24,7 +25,7 @@ first identifying parents, grandparents, great-grandparents, etc.. From
 there, siblings, aunts and uncles, cousins, etc.. can also be
 identified. However, this is a tedious process and it is easy to miss
 family members. We have developed a function that can find all family
-member that are related of degree $n$ or closer that does not rely on
+member that are related of degree $`n`$ or closer that does not rely on
 the tedious process of identifying each family role manually.
 
 Below is an example data set of a family. It contains half-siblings,
@@ -37,6 +38,7 @@ trio information is typically stored and helps readability in small
 example datasets.
 
 ``` r
+
 # Setting seed:
 set.seed(555)
 
@@ -77,6 +79,7 @@ be found in registers. It is possible to have multiple families in the
 same input data or single individuals with no family links.
 
 ``` r
+
 graph = prepare_graph(.tbl = family, 
                       node_attributes = thrs,
                       fcol = "dadcol",
@@ -85,9 +88,9 @@ graph = prepare_graph(.tbl = family,
 graph
 ```
 
-    ## IGRAPH c8b39a6 DN-- 31 44 -- 
+    ## IGRAPH 46678aa DN-- 31 44 -- 
     ## + attr: name (v/c), sex (v/c)
-    ## + edges from c8b39a6 (vertex names):
+    ## + edges from 46678aa (vertex names):
     ##  [1] dad     ->pid        mom     ->pid        dad     ->sib       
     ##  [4] mom     ->sib        dad2    ->mhs        mom     ->mhs       
     ##  [7] dad     ->phs        mom2    ->phs        mgf     ->mom       
@@ -106,9 +109,10 @@ direction in the graph is from parent to offspring.
 
 We can construct a kinship matrix from all family members present in
 `family`, or we can consider only the family members that are of degree
-$n$. We can identify the family members of degree $2$ like this:
+$`n`$. We can identify the family members of degree $`2`$ like this:
 
 ``` r
+
 # get_family_graphs wraps make_ego_graph returns a formatted tbl
 fam_graph = get_family_graphs(pop_graph = graph,
                               ndegree = 2,
@@ -140,6 +144,7 @@ standard plot function from the igraph package, however it is not ideal
 for pedigrees past a certain size.
 
 ``` r
+
 plot(fam_graph$fam_graph[[1]], # choosing pid's family graph 
      layout = layout_as_tree,
      vertex.size = 27.5,
@@ -153,7 +158,7 @@ package.](FromTrioToFamilies_files/figure-html/unnamed-chunk-5-1.png)
 
 In particular, individuals such as paternal uncle’s child (i.e a cousin,
 coded as pucousin above) is not present with this relatedness cut-off as
-such family members are of degree $3$.
+such family members are of degree $`3`$.
 
 ### Calculate kinship matrix
 
@@ -162,6 +167,7 @@ Finally, the kinship matrix can be calculated with
 in the following way:
 
 ``` r
+
 get_kinship(fam_graph$fam_graph[[1]], h2 = 1, index_id = "pid", add_ind = FALSE)
 ```
 
@@ -189,6 +195,7 @@ One such example is using the plotting functionality of pedigrees in
 kinship2.
 
 ``` r
+
 trio = graph_to_trio(graph = fam_graph$fam_graph[[1]], fixParents = TRUE)
 trio
 ```
@@ -216,6 +223,7 @@ which can be used to utilise the powerful plotting tool kit available in
 the kinship2 package.
 
 ``` r
+
 pedigree = with(trio,kinship2::pedigree(id = id, dadid = dadid,momid =  momid,sex =  sex))
 
 plot(pedigree)
