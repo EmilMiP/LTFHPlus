@@ -88,9 +88,9 @@ graph = prepare_graph(.tbl = family,
 graph
 ```
 
-    ## IGRAPH 46678aa DN-- 31 44 -- 
+    ## IGRAPH 09d32f8 DN-- 31 44 -- 
     ## + attr: name (v/c), sex (v/c)
-    ## + edges from 46678aa (vertex names):
+    ## + edges from 09d32f8 (vertex names):
     ##  [1] dad     ->pid        mom     ->pid        dad     ->sib       
     ##  [4] mom     ->sib        dad2    ->mhs        mom     ->mhs       
     ##  [7] dad     ->phs        mom2    ->phs        mgf     ->mom       

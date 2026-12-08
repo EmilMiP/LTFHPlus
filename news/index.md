@@ -1,5 +1,9 @@
 # Changelog
 
+## Changes in v2.2.1
+
+- Removed deprecated use of purrr::invoke()
+
 ## Changes in v2.2.0
 
 CRAN release: 2025-11-17

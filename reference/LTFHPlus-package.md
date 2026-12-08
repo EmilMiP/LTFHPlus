@@ -28,6 +28,8 @@ Useful links:
 
 Authors:
 
+- Emil Michael Pedersen <emp@ph.au.dk>
+
 - Florian Privé <florian.prive.21@gmail.com> \[thesis advisor\]
 
 - Jette Steinbach <jst@econ.au.dk>

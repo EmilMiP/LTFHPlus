@@ -134,9 +134,9 @@ graph = prepare_graph(.tbl = family,
 graph
 ```
 
-    ## IGRAPH a400a3e DN-- 31 44 -- 
+    ## IGRAPH c4df551 DN-- 31 44 -- 
     ## + attr: name (v/c), lower (v/n), upper (v/n)
-    ## + edges from a400a3e (vertex names):
+    ## + edges from c4df551 (vertex names):
     ##  [1] dad     ->pid        mom     ->pid        dad     ->sib       
     ##  [4] mom     ->sib        dad2    ->mhs        mom     ->mhs       
     ##  [7] dad     ->phs        mom2    ->phs        mgf     ->mom       
